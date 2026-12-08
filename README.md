@@ -1,61 +1,60 @@
-# Holograph — Futuristic Glass Developer Portfolio
+<div align="center">
 
-**Holograph** is a high-end, futuristic developer portfolio website featuring deep-space dark backdrops, frosted glass panels, and interactive WebGL shaders. The styling and interaction moments are inspired by the benchmark of `igloo.inc` (scroll-driven storytelling, custom canvas physics, and magnetic cursors).
+# 💻 ADEEP.M — Glassmorphic 3D Developer Portfolio
+### *Dark Glassmorphic Showcase with Interactive CLI Terminal & Three.js Holographic Orb*
 
----
+<p>
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/Three.js_%2B_R3F-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/GSAP_%2B_Lenis-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+</p>
 
-## 🚀 Tech Stack
+**Personal developer portfolio engineered with a dark glassmorphic aesthetic, real-time 3D WebGL holographic orb, an interactive developer CLI terminal, horizontal project rail, and smooth Lenis scroll choreography.**
 
-- **Framework**: Next.js 16 (App Router) + TypeScript
-- **Styling**: Tailwind CSS v4 (inline theme definitions)
-- **WebGL Background**: React Three Fiber + `@react-three/drei` (3D particle morphing scene)
-- **Physics & Smooth Scroll**: Lenis inertial scroll wrapper
-- **Scroll Sequencer**: GSAP + ScrollTrigger (driving horizontal scrolls)
-- **UI Animation**: Framer Motion (magnetic physics, 3D flips, modals)
-
----
-
-## 🛠️ Content Customization
-
-All personal and project metadata is decoupled from structural layout components. You can swap in your real portfolio content by modifying these files:
-
-### 1. Selected Projects Data (`// TODO: replace with your real content`)
-Edit [projects.ts](file:///d:/portfolio/src/data/projects.ts):
-- Replace mock data items in the `projects` array.
-- Fields: `id`, `title`, `description`, `stack` (string arrays), `image` (URL/path), `liveUrl`, `repoUrl`, `year`.
-
-### 2. Certifications & Credentials (`// TODO: replace with your real content`)
-Edit [certificates.ts](file:///d:/portfolio/src/data/certificates.ts):
-- Replace certificates with your credentials.
-- Fields: `id`, `title`, `issuer`, `date`, `image`, `verifyUrl` (direct URL for cryptographic validation).
-
-### 3. Gallery Photo Wall (`// TODO: replace with your real content`)
-Edit [photos.ts](file:///d:/portfolio/src/data/photos.ts):
-- Add your workspace photos, design assets, or screenshots.
-- Fields: `id`, `src` (Unsplash or local files inside `/public`), `caption`, `category` ("Workspace", "Hardware", "Visuals", "Design").
-
-### 4. Personal Information & Terminal CLI
-- Open [page.tsx](file:///d:/portfolio/src/app/page.tsx) to modify your developer name, role headers, stats metrics (FPS/Commits), and bio copy.
-- Open [GlassTerminal.tsx](file:///d:/portfolio/src/components/GlassTerminal.tsx) to customize terminal command responses (`whoami`, `skills`, `socials`) and set up your email address.
+</div>
 
 ---
 
-## 💻 Development Commands
+## 🧩 Interactive Architecture
 
-First, install dependencies:
-```bash
-npm install
+```mermaid
+flowchart LR
+    V[Visitor] --> HERO[Hero + Three.js Holographic Orb]
+    V --> TERM[GlassTerminal · whoami / skills / socials]
+    V --> RAIL[Horizontal Project Rail · src/data/projects.ts]
+    V --> CERT[Certificate Stack & Gallery]
+    V --> CONTACT[Contact Section + canvas-confetti]
+    GSAP[GSAP + Lenis Smooth Scroll + Framer Motion] --> HERO & RAIL & CERT
 ```
 
-Start the local development server:
+---
+
+## ✨ Highlights
+
+- **3D Holographic Centerpiece**: Real-time WebGL orb built with Three.js, `@react-three/fiber`, and `@react-three/drei`.
+- **Interactive `GlassTerminal`**: Built-in command terminal supporting `whoami`, `skills` (`AI & DATA`, `FULL STACK`, `DB & TOOLS`), and `socials`.
+- **Kinetic Showcase**: Smooth Lenis scrolling paired with GSAP timelines, Framer Motion transitions, horizontal project rail, certificate stack, gallery, and `canvas-confetti` feedback.
+
+---
+
+## 🛠️ Tech Stack
+
+Next.js 16.2.9 · React 19.2.4 · TypeScript · Tailwind CSS v4 · Three.js · `@react-three/fiber` · `@react-three/drei` · GSAP · Framer Motion · Lenis · Lucide React · `canvas-confetti`
+
+---
+
+## 🚀 Local Setup
+
 ```bash
+git clone https://github.com/AdeepMohamed/Portfolio.git
+cd Portfolio
+npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the interactive experience.
+---
 
-Verify build output and compile static routes:
-```bash
-npm run build
-```
-
+<div align="center">
+  <sub>Designed &amp; Built by <a href="https://github.com/AdeepMohamed">Adeep Mohamed P</a></sub>
+</div>
